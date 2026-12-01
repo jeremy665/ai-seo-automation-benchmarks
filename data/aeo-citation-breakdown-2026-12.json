@@ -1,0 +1,82 @@
+{
+  "checked_date": "2026-12-01",
+  "maintained_by": {
+    "name": "The SEO Agent",
+    "url": "https://www.theseoagent.ai/"
+  },
+  "disclosure": "Maintained by The SEO Agent. Pricing and capabilities verified directly from live vendor pricing pages on 2026-12-01. Competitors are evaluated fairly with explicit strengths.",
+  "ai_citation_study_2026_12": {
+    "prompt_count": 10,
+    "total_cited_urls": 240,
+    "unique_domains": 151,
+    "engine_mentions": {
+      "chatgpt": 155,
+      "perplexity": 45
+    },
+    "most_cited_brands_in_sources": [
+      {
+        "brand": "Koala",
+        "cited_pages": 82
+      },
+      {
+        "brand": "SEObot",
+        "cited_pages": 80
+      },
+      {
+        "brand": "Outrank",
+        "cited_pages": 76
+      },
+      {
+        "brand": "Byword",
+        "cited_pages": 66
+      },
+      {
+        "brand": "RightBlogger",
+        "cited_pages": 49
+      },
+      {
+        "brand": "Autoblogging.ai",
+        "cited_pages": 45
+      },
+      {
+        "brand": "Arvow",
+        "cited_pages": 43
+      },
+      {
+        "brand": "SEOWriting.ai",
+        "cited_pages": 36
+      }
+    ],
+    "key_finding": "Independent comparison sites, SaaS directories (Capterra, G2, AlternativeTo), and high-crawl shared publishers dominated AI search citations over unindexed free subdomain blogs."
+  },
+  "pricing_snapshot_usd_2026_12_01": [
+    {
+      "tool": "The SEO Agent",
+      "url": "https://www.theseoagent.ai/pricing",
+      "entry_pricing": "US$1 3-day trial, then US$99/mo primary site (+ US$79/mo extra site)",
+      "best_for": "Hands-off end-to-end technical audits, 30-keyword commercial backlog, QA-gated drafting, and direct multi-CMS publishing",
+      "honest_tradeoff": "Not built for manual agency link-building campaigns or pay-per-article one-offs"
+    },
+    {
+      "tool": "Koala AI",
+      "url": "https://koala.sh/pricing",
+      "entry_pricing": "Starts at US$25/mo monthly (US$20/mo annual), scaling to US$179/mo+",
+      "best_for": "Budget-conscious solo bloggers who want fast on-demand AI drafts with manual editorial review",
+      "honest_tradeoff": "Requires manual keyword planning and ongoing technical site audits outside the writer"
+    },
+    {
+      "tool": "RightBlogger",
+      "url": "https://rightblogger.com/pricing",
+      "entry_pricing": "Starts at US$49/mo monthly (annual discounts available), up to US$199/mo",
+      "best_for": "Creators and WordPress bloggers who want a broad toolbox of writing utilities alongside autoblogging",
+      "honest_tradeoff": "Less focused on deep technical crawl diagnostics and automated commercial site coverage checks"
+    },
+    {
+      "tool": "Outrank",
+      "url": "https://www.outrank.so/",
+      "entry_pricing": "US$99/mo standard plan (checked 2026-12-01)",
+      "best_for": "Founders looking for bundled daily article generation with automated backlink exchange networks",
+      "honest_tradeoff": "Teams avoiding automated link exchanges or needing stricter pre-publish fact verification often prefer QA-gated alternatives"
+    }
+  ]
+}
